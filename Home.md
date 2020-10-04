@@ -20,7 +20,7 @@ The name "Rum and Raisin" was chosen for a very specific reason - it's still a k
 
 [Transposed Backbuffer](https://github.com/GooberMan/rum-and-raisin-doom/wiki/Transposed-Backbuffer)
 
-[High Resolution Back Buffer](https://github.com/GooberMan/rum-and-raisin-doom/wiki/High-Resolution-Back-Buffer)
+[High Resolution Backbuffer](https://github.com/GooberMan/rum-and-raisin-doom/wiki/High-Resolution-Backbuffer)
 
 [Precalculated Lit Textures](https://github.com/GooberMan/rum-and-raisin-doom/wiki/Precalculated-Lit-Textures)
 
