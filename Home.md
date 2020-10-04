@@ -4,7 +4,9 @@ Rum and Raisin Doom is a minimal source port based on Chocolate Doom that seeks 
 
 # How to use Rum and Raisin Doom
 
-For now, I am not providing builds. Please direct yourself to the [Chocolate Doom wiki](https://www.chocolate-doom.org/wiki/index.php/Category:Build_instructions) for instructions on how to build from source, as everything there applies to Rum and Raisin Doom.
+For now, I am not providing builds. You can consider this an academic project (with very real results) until that changes.
+
+Please direct yourself to the [Chocolate Doom wiki](https://www.chocolate-doom.org/wiki/index.php/Category:Build_instructions) for instructions on how to build from source, as everything there applies to Rum and Raisin Doom.
 
 # Mission Statement
 
