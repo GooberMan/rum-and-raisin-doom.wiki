@@ -1,4 +1,4 @@
-# High Resolution Back Buffer
+# High Resolution Backbuffer
 
 Because these optimisations are literally pointless without it. Many source ports that start from scratch have had to deal with the same things this article goes in to detail about.
 
