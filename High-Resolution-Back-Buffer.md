@@ -1,6 +1,6 @@
 # High Resolution Back Buffer
 
-Because these optimisations are literally pointless without it.
+Because these optimisations are literally pointless without it. Many source ports that start from scratch have had to deal with the same things this article goes in to detail about.
 
 ## The original Doom renderer
 
