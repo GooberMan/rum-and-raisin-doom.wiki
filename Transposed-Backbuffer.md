@@ -22,11 +22,13 @@ Remember how textures are laid out to optimise cache reads? The clue to the prob
 
 ## The solution
 
-Transpose the back buffer. The creation of your backbuffer is simple - just swap your width and height values for whatever API you're using. After that is where it gets a bit tricky. There's a bunch of code that calculates output positions by doing y * _width_ + x. This will entirely give you bad results. Every one of these needs to become x * _height_ + y.
+Transpose the back buffer. The creation of your backbuffer is simple - just swap your width and height values for whatever API you're using. After that is where it gets a [bit tricky](https://i.imgur.com/JygGemT.png). There's a bunch of code that calculates output positions by doing y * _width_ + x. This will entirely give you bad results. Every one of these needs to become x * _height_ + y.
 
 There's a number of functions that rely on the backbuffer being exactly laid out to original specifications too. The status bar is a big one. The automap will also both define its bounds according to the status bar and write its output pixels to those specifications. It's a bit of annoying grunt work, but once it's done it's done.
 
 ![How it looks in memory now](https://i.imgur.com/mFK2C8Q.png)
+
+_How it looks in memory now_
 
 Thanks to the magic of modern hardware, actually presenting this to the end user in the correct orientation is exactly as efficient as presenting a non-transposed backbuffer is. And in case you're not on modern hardware, Rum and Raisin Doom still retains the SDL 2D renderer usage that Chocolate Doom has. As long as your target supports SDL, you're good to go.
 
