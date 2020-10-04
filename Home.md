@@ -19,3 +19,9 @@ The name "Rum and Raisin" was chosen for a very specific reason - it's still a k
 [Transposed Backbuffer](https://github.com/GooberMan/rum-and-raisin-doom/wiki/Transposed-Backbuffer)
 
 [High Resolution Back Buffer](https://github.com/GooberMan/rum-and-raisin-doom/wiki/High-Resolution-Back-Buffer)
+
+# Who Am I?
+
+I'm Ethan Watson. GooberMan, as the Doom community has known me for about 20 years. I've released [Cacoward-winning maps](https://www.doomworld.com/10years/bestwads/2003.php) (and even [runners up](https://www.doomworld.com/22years/best2.php)). My day job, however, has been making console games since 2003. Primarily an engine programmer these days, I've worked on licensed titles such as [Star Wars: The Force Unleased](https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed) and original IP such as [Quantum Break](https://en.wikipedia.org/wiki/Quantum_Break). I started (finally) working on Rum and Raisin Doom to relax after a day's work on [Returnal](https://www.playstation.com/en-us/games/returnal/). I specialise in low-level optimisation and multithreading - two things that can really help make Carmack's original Doom renderer go BRRRR on modern hardware.
+
+These things are normally written in third person. But this is Doom, and that kinda defeats the point don't you think?
