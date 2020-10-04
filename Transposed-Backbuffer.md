@@ -4,9 +4,9 @@
 
 If you dig in to the internals of Doom, you will come across something entirely non-intuitive - textures are stored in a rotated and flipped sense. If you were to consider a bitmap as a matrix of _width_*_height_ dimensions, Doom's textures are stored after doing what is known as a transpose. Essentially, you switch rows with columns. 
 
-![STARTAN3 as you know it; and how it's laid out in memory](https://i.imgur.com/4SV6f98.png)
+![BIGDOOR2 as you know it; and how it's laid out in memory](https://i.imgur.com/9U16MAf.png)
 
-_STARTAN3 as you know it; and how it's laid out in memory_
+_BIGDOOR2 as you know it; and how it's laid out in memory_
 
 This seems unintuitive, but it is a very important optimisation method. Only allowing one degree of rotational freedom (yaw) ensured that walls could be rendered straight down the screen with only a scaling operation required. By transposing textures, this optimised the read operations. Instead of needing to advance the data pointer by _width_ to advance to the next texel in a wall when rendering, it only needed to advance the data pointer by 1. This was far nicer on the data bus, especially with caching hardware appearing on 386 and standard on 486 class systems.
 
