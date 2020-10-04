@@ -8,6 +8,8 @@ For now, I am not providing builds. You can consider this an academic project (w
 
 Please direct yourself to the [Chocolate Doom wiki](https://www.chocolate-doom.org/wiki/index.php/Category:Build_instructions) for instructions on how to build from source, as everything there applies to Rum and Raisin Doom.
 
+Note that Heretic, Hexen, and Strife are currently broken. I've not looked at their code at all except to ensure they compile and link.
+
 # Mission Statement
 
 Modernise for preservation. We're only interested on increasing the resolution of the software renderer and making it run efficiently on modern hardware. Advanced features are for other source ports.
