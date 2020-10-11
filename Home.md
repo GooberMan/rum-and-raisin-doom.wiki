@@ -2,6 +2,10 @@
 
 Rum and Raisin Doom is a minimal source port based on Chocolate Doom that seeks to do one thing: Modernise the original software renderer. This wiki will go in to the theory and implementation details behind each decision and feature implemented.
 
+# Current speed-up over a minimal high-res Doom renderer
+
+![](https://i.imgur.com/n7Navw1.png)
+
 # How to use Rum and Raisin Doom
 
 For now, I am not providing builds. You can consider this an academic project (with very real results) until that changes.
