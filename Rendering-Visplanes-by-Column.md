@@ -14,6 +14,10 @@ Remember how we started off talking about a polygon? With this in mind about a p
 
 ![](https://i.imgur.com/ldDaStu.png)
 
+So how does a polygon get processed by a rendering engine? Simple. It constructs **scanlines** from your polygon. For each row of pixels on your screen, it works out the beginning and ending pixels that a polygon overlaps and fills it in with whatever you choose. In our case, perspective-corrected texture data.
+
+![](https://i.imgur.com/gEnmbf3.png)
+
 This is essentially what a **visplane** is. Short for **visible planes**, it is simply the Doom engine's way of providing constraints on floor and ceiling planes for rendering purposes.
 
 ## Visplanes, and how they're rendered in the original code.
