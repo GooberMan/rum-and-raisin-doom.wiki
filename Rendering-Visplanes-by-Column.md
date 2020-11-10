@@ -62,7 +62,9 @@ But what you do get at the end of the day is _very_ efficient flat rendering at 
 
 ![](https://i.imgur.com/SU8kJLT.png)
 
-Also [notice the errors that crop up](https://i.imgur.com/GUnp0kv.png) with the original code when using widescreen. There are several ways to solve this if you keep spans, but I'm not keeping spans and this method is fast and fairly accurate.
+Also [notice the errors that crop up](https://i.imgur.com/GUnp0kv.png) with the original code when using widescreen. Similarly, the more pixels away you get from the start of a span [the more inaccuracies get introduced](https://youtu.be/889S6RT60aw) with the original, non-self-corrective interpolation method.
+
+There are several ways to solve these if you keep spans, and source ports since the code release have explored a few of these options, but I'm not keeping spans and this method is fast and fairly accurate.
 
 ## This method may work well without a transposed buffer
 
